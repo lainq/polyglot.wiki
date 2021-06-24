@@ -1,1 +1,1 @@
-### Hello
+> This wiki is the same as the documentation 😄. 
